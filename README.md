@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Manikanta321114">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&height=44&lines=Aspiring+AI+%26+Full-Stack+Developer;Building+with+Python%2C+React%2C+FastAPI+%26+Applied+AI;Based+in+Bengaluru%2C+India" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=56&lines=Aspiring+AI+%26+Full-Stack+Developer;Building+with+Python%2C+React%2C+FastAPI+%26+Applied+AI;Based+in+Bengaluru%2C+India" alt="Typing SVG" />
   </a>
 </p>
 
